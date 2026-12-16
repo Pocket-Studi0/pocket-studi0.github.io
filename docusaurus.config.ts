@@ -119,7 +119,7 @@ const config: Config = {
         },
         { to: "/blog", label: "Blog", position: "left" },
         {
-          href: "https://github.com/facebook/docusaurus",
+          href: "https://github.com/Pocket-Studi0/PocketOS",
           label: "GitHub",
           position: "right",
         },
