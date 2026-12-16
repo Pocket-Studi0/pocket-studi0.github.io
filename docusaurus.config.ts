@@ -51,10 +51,18 @@ const config: Config = {
         crossorigin: "anonymous",
       },
     },
+    {
+      tagName: "link",
+      attributes: {
+        rel: "preconnect",
+        href: "https://fonts.google.com",
+      },
+    },
   ],
 
   stylesheets: [
     "https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@200..700&family=Stack+Sans+Notch:wght@200..700&family=Stack+Sans+Text:wght@200..700&display=swap",
+    "https://fonts.google.com/specimen/Stack+Sans+Notch?selection.family=Stack+Sans+Notch:wght@200..700&preview.script=Latn"
   ],
 
   presets: [

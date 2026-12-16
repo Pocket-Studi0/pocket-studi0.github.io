@@ -8,12 +8,12 @@
   --ifm-font-family-base:
     "Stack Sans Text", system-ui, -apple-system, sans-serif;
   --ifm-heading-font-family:
-    "Stack Sans Headline", "Stack Sans Text", system-ui, sans-serif;
+    "Stack Sans Notch", system-ui, sans-serif;
 }
 
 /* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #ff5500;
+  --ifm-color-primary: #E33E3E;
   --ifm-color-primary-dark: #e64d00;
   --ifm-color-primary-darker: #d94900;
   --ifm-color-primary-darkest: #b33c00;
@@ -26,7 +26,7 @@
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme="dark"] {
-  --ifm-color-primary: #ff5500;
+  --ifm-color-primary: #FF7129;
   --ifm-color-primary-dark: #e64d00;
   --ifm-color-primary-darker: #d94900;
   --ifm-color-primary-darkest: #b33c00;
